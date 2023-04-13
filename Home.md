@@ -17,7 +17,7 @@ The design process can be split into four parts:
     * Using a digital crossover (minidsp 2x4) to apply an easily modifiable crossover
     * Based on ground-plane measurements
 3. Anechoic chamber
-    * Getting a proper frequency response from the speakers when measured in the anechoic chamber. 
+    * Getting a proper frequency response from the speakers 
     * Measurement included horizontal and vertical off-axis responses in far-field, as well as on-axis in near-field.
 4. Design of the analog crossover
     * Based on the anechoic chamber measurements and simulated response.
