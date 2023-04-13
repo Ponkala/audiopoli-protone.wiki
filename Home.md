@@ -1,6 +1,6 @@
 Welcome to the wiki! I will document the design process of the Audiopoli Protone speakers here.
 But first the specifications:
-* AB acoustics SB26ADC-C000-4 1" dome tweeter in a Somasonus waveguide
+* SB acoustics SB26ADC-C000-4 1" dome tweeter in a Somasonus waveguide
 * SB acoustics SB17MFC35-4 6" woofer
 * ICEpower 50ASX2SE Class D power amplifier
 * Custom active analog crossover
