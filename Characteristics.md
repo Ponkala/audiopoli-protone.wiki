@@ -18,4 +18,5 @@ The following measurements were done on 12.04.2023.<br>
 |:--:| 
 | *Tweeter and Woofer summed.* |
 
+From these measurements it's evident that the tweeter's waveguide is doing a fantastic job in giving a wide directivity.
 
