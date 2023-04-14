@@ -14,7 +14,9 @@ The following measurements were done on 12.04.2023.<br>
 | *Raw woofer response.* |
 
 ### Combined
-| <img src=https://user-images.githubusercontent.com/61983060/232021993-ac7d3691-f67e-4c97-8826-d93e2113e465.jpg height=70% width=70%> | 
+| ![combined response](https://user-images.githubusercontent.com/61983060/232031043-03818463-24ca-439f-ac13-d6bfac0d0c66.png#gh-dark-mode-only)
+![combined response](https://user-images.githubusercontent.com/61983060/232031646-8be0585d-e301-49c4-a227-7e55f295162a.png#gh-light-mode-only) | 
 |:--:| 
 | *Tweeter and Woofer summed.* |
+
 
