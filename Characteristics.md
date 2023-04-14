@@ -1,5 +1,6 @@
-Each consecutive line indicates +10&deg; angle increase.<br>
+Each consecutive line indicates +10&deg; angle increase. No smoothening applied<br>
 The following measurements were done on 12.04.2023.<br>
+
 ## Raw Responses
 ### Tweeter
 | <img src=https://user-images.githubusercontent.com/61983060/232021906-c3612485-6c24-4303-9e8d-bd2c0f887173.jpg height=70% width=70%> | 
