@@ -21,6 +21,7 @@ The following measurements were done on 12.04.2023.<br>
 From these measurements it's evident that the tweeter's waveguide is doing a fantastic job in giving a wide directivity.
 
 ## Simulated responses
+Simulated in VituixCAD after anechoic chamber measurements. The results have found to be reasonably accurate
 ### Power response
 | <img src=https://user-images.githubusercontent.com/61983060/232349383-b10f8aef-8b65-4073-91ae-734769ab1bc7.PNG height=70% width=70%> | 
 |:--:| 
