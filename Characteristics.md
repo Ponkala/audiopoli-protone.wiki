@@ -20,3 +20,18 @@ The following measurements were done on 12.04.2023.<br>
 
 From these measurements it's evident that the tweeter's waveguide is doing a fantastic job in giving a wide directivity.
 
+## Simulated responses
+### Power response
+| <img src=https://user-images.githubusercontent.com/61983060/232349383-b10f8aef-8b65-4073-91ae-734769ab1bc7.PNG height=70% width=70%> | 
+|:--:| 
+| *Power response* |
+
+### Directivity
+| <img src=https://user-images.githubusercontent.com/61983060/232349497-0d75042d-9d6c-476f-9a01-89d7313f9c66.PNG height=70% width=70%> | 
+|:--:| 
+| *Horizontal* |
+
+| <img src=https://user-images.githubusercontent.com/61983060/232349518-c5e66fc6-dbe6-4659-81fd-3fbecc8ebffc.PNG height=70% width=70%> | 
+|:--:| 
+| *Vertical* |
+
