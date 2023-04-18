@@ -7,7 +7,7 @@ The enclosure is made out of MDF that is CNC machined into pieces. The MDF is fo
 |:--:| 
 | *Enclosure before sanding. Note the plywood chin, which is due to the panel being misaligned in the CNC.* |
 <br>
-We use the SomaSonus SB26 waveguide for the tweeter (noPS, 6" version). The waveguide is 3D printed, since that is the method we have at hand and it's cheap. Filament is wood-filled PLA since it's quite easy to sand down, as well as paint.<br><br>
+We use the SomaSonus SB26 waveguide for the tweeter (noPS, 6" version). The waveguide is 3D printed, since that is the method we have at hand and it's cheap. Filament is wood-filled PLA since it's quite easy to sand down, as well as paint. A clamp was also designed to better attach the tweeter to the waveguide. The clamp can be 3d printed using basic PLA with low quality settings.<br><br>
 
 
 | <img src=https://user-images.githubusercontent.com/61983060/231980518-b67eb7c6-5346-4a3d-b74b-ecb43ed4dbe1.jpg height=50% width=50%> | 
