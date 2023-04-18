@@ -14,6 +14,11 @@ We use the SomaSonus SB26 waveguide for the tweeter (noPS, 6" version). The wave
 |:--:| 
 | *A painted waveguide slotted in* |
 
+| <img src=https://user-images.githubusercontent.com/61983060/232838476-4e35e655-384f-4604-a0c8-ca1638be7387.PNG height=70% width=70%> | 
+|:--:| 
+| *Clamp for attaching the tweeter to the waveguide.* |
+
+
 <br>
-The CAD files for the enclosure will be added to this repo.
+The CAD files for the enclosure will be added to the repo.
 
