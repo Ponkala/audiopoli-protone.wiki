@@ -19,5 +19,5 @@ The filters are designed as described on on [linkwitzlab](https://www.linkwitzla
 ### Layout
 | <img src=https://user-images.githubusercontent.com/61983060/233101556-f895e066-708a-4028-a172-c422f436b8a9.png height=70% width=70%>|
 |:--:| 
-| *Crossover layout* |
+| *Crossover layout with dimensions* |
 
