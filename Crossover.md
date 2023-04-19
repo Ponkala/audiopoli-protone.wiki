@@ -5,7 +5,7 @@ The lowpass filter for the woofer is a combination of a LR4 lowpass and a notch 
 |:--:| 
 | *Crossover simulated response.* |
 
-| <img src=https://user-images.githubusercontent.com/61983060/233084580-9177630d-2430-4682-83fc-61edd7248073.PNG height=70% width=70%>|
+| <img src=https://user-images.githubusercontent.com/61983060/233084580-9177630d-2430-4682-83fc-61edd7248073.PNG height=40% width=40%>|
 |:--:| 
 | *Crossover block diagram* |
 
