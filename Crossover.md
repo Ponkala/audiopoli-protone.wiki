@@ -9,6 +9,8 @@ The filters are designed as described on on [linkwitzlab](https://www.linkwitzla
 |:--:| 
 | *Crossover simulated response.* |
 
+Measuring the crossover transfer function confirms the simulation results. The results were within the expected range for the chosen component tolerances.
+
 | <img src=https://user-images.githubusercontent.com/61983060/233084580-9177630d-2430-4682-83fc-61edd7248073.PNG height=40% width=40%>|
 |:--:| 
 | *Crossover block diagram* |
