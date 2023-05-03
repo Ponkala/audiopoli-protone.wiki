@@ -13,11 +13,11 @@ The filters are designed as described on on [linkwitzlab](https://www.linkwitzla
 |:--:| 
 | *Crossover block diagram* |
 ### Schematics
-| <img src=https://user-images.githubusercontent.com/61983060/233099887-9edf3bba-7229-454d-92d0-9efc3b86fd79.PNG height=70% width=70%>|
+| <img src=https://user-images.githubusercontent.com/61983060/236016844-7e0824f5-2766-43fc-a8f1-4886ca333670.png height=70% width=70%>|
 |:--:| 
 | *Crossover schematics* |
 ### Layout
-| <img src=https://user-images.githubusercontent.com/61983060/233101556-f895e066-708a-4028-a172-c422f436b8a9.png height=70% width=70%>|
+| <img src=https://user-images.githubusercontent.com/61983060/236016449-383ed0cc-f721-4883-9093-2ba4b892c229.png height=70% width=70%>|
 |:--:| 
 | *Crossover layout with dimensions* |
 
