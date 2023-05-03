@@ -21,7 +21,7 @@ The design process can be split into four parts:
     * Measurement included horizontal and vertical off-axis responses in far-field, as well as on-axis in near-field.
 4. Design of the analog crossover
     * Based on the anechoic chamber measurements and simulated response.
-    * We're here!
+    * First revision shows that the simulations are accurate. Subjective listening tests also verify the results.
 
 | <img src="https://user-images.githubusercontent.com/61983060/231704371-ce8e149c-9692-4b1c-b551-3bfec84e8be3.jpg" width=100% height=100%> | 
 |:--:| 
