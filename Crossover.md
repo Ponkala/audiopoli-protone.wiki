@@ -2,7 +2,11 @@
 <br>
 The lowpass filter for the woofer is a combination of a LR4 lowpass and a notch filter. For the tweeter we used LR2 highpass in combination with two notch filters. The notch filters are vital to the design, as they are the ones that actually make the response smooth.<br>
 <br>
-The filters are designed as described on on [linkwitzlab](https://www.linkwitzlab.com/). The website is absolutely amazing for active filter design with good explanation on the mathematics. The matlab script filtercalc uses that as the source for the equations.
+The filters are designed as described on on [linkwitzlab](https://www.linkwitzlab.com/). The website is absolutely amazing for active filter design with good explanation on the mathematics. The matlab script filtercalc uses that as the source for the equations.<br>
+<br>
+The crossover also includes step down circuitry using the LM317 and LM337 linear regulators. This enables us to provide the crossover the required supply voltage from the power amplifier's auxiliary power terminals. The first iteration lowered the voltage down to +-15 V, but since it caused the operation amplifiers (OPA1604) to heat up significantly, we opted for +-7 V for the final version. The entire crossover uses around 30 mA idle current.<br>
+<br>
+Why OPA1604? Because it's offered in quad-package and it provides really low noise and distortion. The quad-pack was kindof a must-have, to enable the crossover to be as low cost as possible.
 
 
 | <img src=https://user-images.githubusercontent.com/61983060/233080783-eabd4a5d-3134-4dcd-9049-decba7fde36d.png height=70% width=70% >| 
