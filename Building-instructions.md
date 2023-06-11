@@ -44,7 +44,7 @@ Equipment:
 |:--:| 
 | Apply wood glue on all edges of both front and back pieces. |
 
-* Both the front and back piece are 4mm too tall. **LEAVE THE EXTRA 4mm AT THE TOP BY ALIGNING THE BOTTOM OF THE ENCLOSURE**.
+* Double-check if this is true for your piece: Both the front and back piece are 4mm too tall. **LEAVE THE EXTRA 4mm AT THE TOP BY ALIGNING THE BOTTOM OF THE ENCLOSURE**.
 * Attach the pieces
 * Use some time to align the pieces as well as you can
 * Attach a clamp (or two) **AND USE SCRAP WOOD OR PLASTIC TO PROTECT THE WOOD**
