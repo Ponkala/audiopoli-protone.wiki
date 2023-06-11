@@ -1,0 +1,67 @@
+# Enclosure
+Make sure you have the correct pieces for building a single speaker:
+* Enclosure front
+* Enclosure back
+* 2 enclosure side pieces
+* 2 enclosure top/bottom pieces 
+
+Equipment:
+* Wood glue (we used Kiilto-66)
+* 2 clamps 
+* Scrap wood/plastic/anything to keep clamps from touching your beautiful wood
+
+| <img src="https://user-images.githubusercontent.com/1809062/244956970-fb62b3df-9fae-4293-b28e-054abeb0aec1.jpeg" width=50% height=50%> | 
+|:--:| 
+| Parts for the speaker enclosure. |
+
+## Step 1: Glueing sides to top and bottom pieces
+* Apply wood glue to the shorter sides of the side pieces (larger pieces)
+* Spread the glue using your finger
+* Attach pieces together
+* Spend some making sure everything aligns well
+
+| <img src="https://user-images.githubusercontent.com/1809062/244957319-baa0636e-d896-4289-992a-7f8358aa33c5.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/244957910-ae08c50e-96ab-4968-b2d1-3b46e606e708.jpg" width=40% height=40%> | 
+|:--:| 
+| Glue side pieces to top and bottom pieces and attach pieces together |
+
+
+* Attach clamps **AND USE SCRAP WOOD OR PLASTIC TO PROTECT THE WOOD**
+* Tune the clamps and make sure everything aligns well by adjusting the pieces by hand
+* Let rest for 20 minutes
+* Use this time to apply wood glue to inner and outer seams to seal them (very hi-fi)
+
+| <img src="https://user-images.githubusercontent.com/1809062/244957996-00eb2103-fbb9-44d2-ab62-2e55f20f5a9a.jpg" width=40% height=40%>  | 
+|:--:| 
+| Clamps attached **WITH WOOD SCRAPS TO PROTECT YOUR BEAUTIFUL SPEAKERS** |
+
+## Step 2: Glueing front and back pieces
+
+* Apply wood glue on all edges of both front and back pieces
+* Spread wood glue using your finger
+* **Make sure the oval tweeter hole on the front piece and reflex tube mounting hole on the back piece align**. The medium sized round hole on the back piece should be behind the tweeter and not the woofer element.
+
+| <img src="https://user-images.githubusercontent.com/1809062/244958505-594dd1df-68be-4826-b132-683a07d19438.jpg" width=40% height=40%>  | 
+|:--:| 
+| Apply wood glue on all edges of both front and back pieces. |
+
+* Attach the pieces
+* Use some time to align the pieces as well as you can
+* Both the front and back piece are 4mm too tall (sorry)
+* Attach a clamp (or two) **AND USE SCRAP WOOD OR PLASTIC TO PROTECT THE WOOD**
+* Let rest for 20 minutes
+* Apply wood glue to the inner and outer seams to seal them
+
+| <img src="https://user-images.githubusercontent.com/1809062/244959977-ff26ea57-de74-4f73-928c-bdb1cd03ef1f.jpg" width=40% height=40%>  | 
+|:--:| 
+| A full enclosure with a clamp. |
+
+## Step 3: Optional finishes
+
+* There is a 4mm misalignment between front/back and other pieces, which can be fixed by using a belt sander. Have fun :D.
+* If your box has some pieces sticking out, use for example a disc sander to fix them.
+ 
+| <img src="https://user-images.githubusercontent.com/1809062/244960210-4ac5a181-00f8-4ed4-869c-002e4d93346f.jpg" width=40% height=40%>  | 
+|:--:| 
+| 4mm misalignment between front/back and other pieces. |
+
+
