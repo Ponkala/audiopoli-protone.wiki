@@ -56,8 +56,11 @@ Equipment:
 | A full enclosure with a clamp. |
 
 ## Step 3: Woofer circle
+* Apply glue on the outside of the woofer inset circle and put in place.
 
-
+| <img src="https://user-images.githubusercontent.com/1809062/246183882-76669c49-1745-4169-97f9-6260abf67deb.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/246183872-d0c9f61b-3845-4436-98ea-53e72584bde9.jpg" width=40% height=40%> | 
+|:--:| 
+| Attaching the wooder inset circle |
 ## Step 4: Enclosure finishes
 
 * It is generally recommended to sand all visible sides of the enclosure.
