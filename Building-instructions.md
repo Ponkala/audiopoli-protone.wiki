@@ -35,7 +35,8 @@ Equipment:
 | Clamps attached **WITH WOOD SCRAPS TO PROTECT YOUR BEAUTIFUL SPEAKERS** |
 
 ## Step 2: Glueing front and back pieces
-
+* Check that the longer side of the side pieces and front and back pieces have the same length. If not, measure and cut an appropriate amount from over the tweeter using a circular saw.
+* Check that attaching the front and back pieces leaves no large gaps and possible fix them by sanding the enclosure.
 * Apply wood glue on all edges of both front and back pieces
 * Spread wood glue using your finger
 * **Make sure the oval tweeter hole on the front piece and reflex tube mounting hole on the back piece align**. The medium sized round hole on the back piece should be behind the tweeter and not the woofer element.
@@ -44,7 +45,6 @@ Equipment:
 |:--:| 
 | Apply wood glue on all edges of both front and back pieces. |
 
-* Double-check if this is true for your piece: Both the front and back piece are 4mm too tall. **LEAVE THE EXTRA 4mm AT THE TOP BY ALIGNING THE BOTTOM OF THE ENCLOSURE**.
 * Attach the pieces
 * Use some time to align the pieces as well as you can
 * Attach a clamp (or two) **AND USE SCRAP WOOD OR PLASTIC TO PROTECT THE WOOD**
@@ -55,13 +55,15 @@ Equipment:
 |:--:| 
 | A full enclosure with a clamp. |
 
-## Step 3: Optional finishes
+## Step 3: Woofer circle
 
-* There is a 4mm misalignment between front/back and other pieces, which can be fixed by using a belt sander. Have fun :D.
-* If your box has some pieces sticking out, use for example a disc sander to fix them.
+
+## Step 4: Enclosure finishes
+
+* It is generally recommended to sand all visible sides of the enclosure.
+* Before applying primer or paint, it is recommended to apply a 50-50 mixture of wood glue and water to the enclosure, using a paintbrush.
+* Apply primer and paint
  
-| <img src="https://user-images.githubusercontent.com/1809062/244960210-4ac5a181-00f8-4ed4-869c-002e4d93346f.jpg" width=40% height=40%>  | 
-|:--:| 
-| 4mm misalignment between front/back and other pieces. |
+
 
 
