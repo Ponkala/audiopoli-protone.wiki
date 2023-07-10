@@ -66,7 +66,27 @@ Equipment:
 * It is generally recommended to sand all visible sides of the enclosure.
 * Before applying primer or paint, it is recommended to apply a 50-50 mixture of wood glue and water to the enclosure, using a paintbrush.
 * Apply primer and paint
- 
+
+# Electronics
+
+You will get the crossover as panelized and populated pcb's. This means that there are two crossover/panel that you have to separate from each other. It is important that you do not flex the pcb's when you separate them, as that can cause stress in the components that can break them. The siderails can be left on if you so wish.
+
+
+|  <img src="https://github.com/Ponkala/audiopoli-protone/assets/61983060/28389104-2749-4201-92cd-360b79458302" width=50% height=50%><img src="https://github.com/Ponkala/audiopoli-protone/assets/61983060/aa8e4fd1-61a6-4366-88be-968dead49c0b" width=60% height=60%>  | 
+|:--:| 
+| Be careful when seperating the pcb's from each other.|
+
+
+The cabling from the XLR connector to the crossover is ~10cm of XLR cable. The nicer you strip the wires the easier it is to solder them on the pcb as the holes for the wiring are quite small.
+* **RED** is positive signal
+* **WHITE** is negative signal
+* **SHIELDING** is ground or shielding
+
+|  <img src="https://github.com/Ponkala/audiopoli-protone/assets/61983060/7b906b9b-3917-4455-8cc2-a41e2836b650" width=50% height=50%> <img src="https://github.com/Ponkala/audiopoli-protone/assets/61983060/7386cab7-ed42-4cc2-819d-844b53287cae" width=50% height=50%> <img src="https://github.com/Ponkala/audiopoli-protone/assets/61983060/08fbfa93-dfa9-4bfe-a69d-52a97f9ed42c" width=50% height=50%>   | 
+|:--:| 
+| End result should look something like this.|
+
+
 
 
 
