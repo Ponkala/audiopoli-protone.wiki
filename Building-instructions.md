@@ -73,9 +73,32 @@ Equipment:
 |:--:| 
 | Parts for completing a speaker pair.|
 
+1. 2 power cables
+2. 2 aux power cables
+3.  4 audio output cables
+4. 2 audio input cables 
+5. ~30cm xlr cable (**split this into 2x15cm**)
+
+
+6. 2 protone audicrossover pcbs
+7. 2 power connector fuses
+8. 2 power connectors
+9. 2 xlr ports 
+10. 2 icepower 50asx2se
+
 | <img src="https://user-images.githubusercontent.com/1809062/256314151-811dd637-1914-4c39-82e9-8c8f800d2ff9.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/256314960-eaa6f019-1d56-4048-b369-70fb5b4f9244.png" width=40% height=40%> | 
 |:--:| 
 | More parts for completing a speaker pair.|
+
+11. 2 woofers
+12. 2 tweeters
+13. 2 reflex tubes
+14. 2 audio guides
+15. 2 audio guide clamps 
+
+16. sound absorbing wool (you will need a lot more than in image!)
+17. insulation tape (for insulating the audio guides, measure appropriately)
+18. ~32 screws
 
 ## Crossover
 You will get the crossover as panelized and populated pcb's. This means that there are two crossover/panel that you have to separate from each other. It is important that you do not flex the pcb's when you separate them, as that can cause stress in the components that can break them. The siderails can be left on if you so wish.
