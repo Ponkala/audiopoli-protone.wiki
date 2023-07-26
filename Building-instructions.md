@@ -111,6 +111,7 @@ You will get the crossover as panelized and populated pcb's. This means that the
 |:--:| 
 | Be careful when seperating the pcb's from each other.|
 
+## Connections
 
 The cabling from the XLR connector to the crossover is ~10cm of XLR cable. The nicer you strip the wires the easier it is to solder them on the pcb as the holes for the wiring are quite small.
 * **RED** is positive signal
@@ -121,7 +122,10 @@ The cabling from the XLR connector to the crossover is ~10cm of XLR cable. The n
 |:--:| 
 | End result should look something like this.|
 
-
+Solder the XLR wire as shown to the crossover:
+|  <img src="https://user-images.githubusercontent.com/1809062/256318165-71a4fcf9-a72b-4c96-ae79-37f7140ae58a.jpg" width=50% height=50%> | 
+|:--:| 
+| Soldering the XLR cable to the crossover.|
 
 
 
