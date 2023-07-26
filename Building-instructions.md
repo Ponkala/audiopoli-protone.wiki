@@ -69,6 +69,9 @@ Equipment:
 
 # Electronics
 
+## Parts
+For completing the speaker pair build, you will need the following 18 items:
+
 | <img src="https://user-images.githubusercontent.com/1809062/256311906-bf4c3b9a-024d-4f8f-bc59-353934e020c1.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/256313180-cc703831-83a3-4d65-8c78-58183aebdf2c.jpg" width=40% height=40%> | 
 |:--:| 
 | Parts for completing a speaker pair.|
