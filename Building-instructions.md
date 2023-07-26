@@ -69,6 +69,15 @@ Equipment:
 
 # Electronics
 
+| <img src="https://user-images.githubusercontent.com/1809062/256311906-bf4c3b9a-024d-4f8f-bc59-353934e020c1.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/256313180-cc703831-83a3-4d65-8c78-58183aebdf2c.jpg" width=40% height=40%> | 
+|:--:| 
+| Parts for completing a speaker pair.|
+
+| <img src="https://user-images.githubusercontent.com/1809062/256314151-811dd637-1914-4c39-82e9-8c8f800d2ff9.jpg" width=40% height=40%> <img src="https://user-images.githubusercontent.com/1809062/256314960-eaa6f019-1d56-4048-b369-70fb5b4f9244.png" width=40% height=40%> | 
+|:--:| 
+| More parts for completing a speaker pair.|
+
+## Crossover
 You will get the crossover as panelized and populated pcb's. This means that there are two crossover/panel that you have to separate from each other. It is important that you do not flex the pcb's when you separate them, as that can cause stress in the components that can break them. The siderails can be left on if you so wish.
 
 
