@@ -131,8 +131,12 @@ Solder the XLR wire as shown to the crossover:
 
 Insert the fuse inside of power connector. Attach the vutton to the power connector and check that it aligns with the beloq image so that the wiring corresponds.
 
-![20230718_202902](https://github.com/Ponkala/audiopoli-protone/assets/1809062/255d56ac-501f-44e9-bb3d-925940801c69)
-the power 
+
+Solder the XLR wire as shown to the crossover:
+|<img src="https://user-images.githubusercontent.com/1809062/261365386-255d56ac-501f-44e9-bb3d-925940801c69.jpg" width=50% height=50%> | 
+|:--:| 
+| Wiring for the power connector |
+
 ![20230718_202539](https://github.com/Ponkala/audiopoli-protone/assets/1809062/4719e3f9-571d-4e94-b2da-5142bc8c137b)
 
 ![20230718_203018](https://github.com/Ponkala/audiopoli-protone/assets/1809062/c42f485c-a7d4-415c-850e-15b55185c16d)
