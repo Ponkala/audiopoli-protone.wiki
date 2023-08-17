@@ -100,7 +100,7 @@ For completing the speaker pair build, you will need the following 18 items:
 15. 2 audio guide clamps 
 
 16. sound absorbing wool (you will need a lot more than in image!)
-17. insulation tape (for insulating the audio guides, measure appropriately)
+17. insulation tape for waveguide. ~40cm needed.
 18. ~32 screws
 
 ## Crossover
