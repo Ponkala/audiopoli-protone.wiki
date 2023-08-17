@@ -131,8 +131,6 @@ Solder the XLR wire as shown to the crossover:
 
 Insert the fuse inside of power connector. Attach the vutton to the power connector and check that it aligns with the beloq image so that the wiring corresponds.
 
-
-Solder the XLR wire as shown to the crossover:
 |<img src="https://user-images.githubusercontent.com/1809062/261365386-255d56ac-501f-44e9-bb3d-925940801c69.jpg" width=50% height=50%> | 
 |:--:| 
 | Wiring for the power connector |
