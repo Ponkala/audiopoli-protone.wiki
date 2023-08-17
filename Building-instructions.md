@@ -129,18 +129,18 @@ Solder the XLR wire as shown to the crossover:
 
 ### Power
 
-Insert the fuse inside of power connector. Attach the vutton to the power connector and check that it aligns with the beloq image so that the wiring corresponds.
+Insert the fuse inside of power connector. Attach the button to the power connector and check that it aligns with the below image so that the wiring corresponds.
 
 |<img src="https://user-images.githubusercontent.com/1809062/261365190-c42f485c-a7d4-415c-850e-15b55185c16d.jpg" width=50% height=50%> | 
 |:--:| 
 | Insert the fuse inside the power connector. |
 
+Wiring behind the connector. You can cut the small wires from the amplifier power cables, as they are very long.
 
 |<img src="https://user-images.githubusercontent.com/1809062/261365386-255d56ac-501f-44e9-bb3d-925940801c69.jpg" width=50% height=50%> | 
 |:--:| 
 | Wiring for the power connector. |
 
-![20230718_202539](https://github.com/Ponkala/audiopoli-protone/assets/1809062/4719e3f9-571d-4e94-b2da-5142bc8c137b)
 
 
 
