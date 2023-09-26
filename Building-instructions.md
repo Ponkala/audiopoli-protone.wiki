@@ -127,6 +127,14 @@ Solder the XLR wire as shown to the crossover:
 |:--:| 
 | Soldering the XLR cable to the crossover.|
 
+
+Solder the XLR connector using the XLR female pinout.
+
+|<img src="https://user-images.githubusercontent.com/1809062/270737604-f79ee707-977f-4446-a9f9-84b9ed4364ef.jpg" width=40% height=50%>  <img src="https://user-images.githubusercontent.com/1809062/270739867-68075ff6-949e-4355-adf0-10f4f042cb5c.png" width=40% height=50%>| 
+|:--:| 
+| Connecting the wires to the XLR connector. |
+
+
 ### Power
 
 Insert the fuse inside of power connector. Attach the button to the power connector and check that it aligns with the below image so that the wiring corresponds.
@@ -140,6 +148,9 @@ Wiring behind the connector. You can cut the small wires from the amplifier powe
 |<img src="https://user-images.githubusercontent.com/1809062/261365386-255d56ac-501f-44e9-bb3d-925940801c69.jpg" width=50% height=50%> | 
 |:--:| 
 | Wiring for the power connector. |
+
+
+
 
 
 
