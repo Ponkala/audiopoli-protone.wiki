@@ -135,6 +135,17 @@ Solder the XLR connector using the XLR female pinout.
 | Connecting the wires to the XLR connector. |
 
 ### Tweeter/Woofer Connections
+Strip the wires of the tweeter and woofer cables and solder as in the following image:
+
+|<img src="https://github.com/Ponkala/audiopoli-protone/assets/1809062/552bcd6c-70d4-4e45-bd33-9fb5182cb5d1" width=50% height=50%> | 
+|:--:| 
+| Solder the tweeter cable as shown. |
+
+When both of the wires are soldered correctly it should look like this:
+
+|<img src="https://github.com/Ponkala/audiopoli-protone/assets/1809062/05269aa1-f30a-4748-9dfa-fdf86b559057" width=50% height=50%> | 
+|:--:| 
+| Tweeter and woofer wires soldered correctly (marked with arrows). |
 
 
 ### Power
