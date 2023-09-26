@@ -112,7 +112,7 @@ You will get the crossover as panelized and populated pcb's. This means that the
 | Be careful when seperating the pcb's from each other.|
 
 ## Connections
-
+### XLR
 The cabling from the XLR connector to the crossover is ~10cm of XLR cable. The nicer you strip the wires the easier it is to solder them on the pcb as the holes for the wiring are quite small.
 * **RED** is positive signal
 * **WHITE** is negative signal
@@ -133,6 +133,8 @@ Solder the XLR connector using the XLR female pinout.
 |<img src="https://user-images.githubusercontent.com/1809062/270737604-f79ee707-977f-4446-a9f9-84b9ed4364ef.jpg" width=40% height=50%>  <img src="https://user-images.githubusercontent.com/1809062/270739867-68075ff6-949e-4355-adf0-10f4f042cb5c.png" width=40% height=50%>| 
 |:--:| 
 | Connecting the wires to the XLR connector. |
+
+### Tweeter/Woofer Connections
 
 
 ### Power
