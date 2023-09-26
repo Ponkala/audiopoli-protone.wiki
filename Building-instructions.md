@@ -128,7 +128,7 @@ Solder the XLR wire as shown to the crossover:
 | Soldering the XLR cable to the crossover.|
 
 
-Solder the XLR connector using the XLR female pinout.
+Before soldering the XLR connector, you should insert the crossover into the speaker enclosure, pull the wire through the XLR connector hole and then solder it outside of the enclosure. Then solder the XLR connector using the XLR female pinout below.
 
 |<img src="https://user-images.githubusercontent.com/1809062/270737604-f79ee707-977f-4446-a9f9-84b9ed4364ef.jpg" width=40% height=50%>  <img src="https://user-images.githubusercontent.com/1809062/270739867-68075ff6-949e-4355-adf0-10f4f042cb5c.png" width=40% height=50%>| 
 |:--:| 
@@ -168,6 +168,15 @@ Wiring behind the connector. You can cut the small wires from the amplifier powe
 |<img src="https://user-images.githubusercontent.com/1809062/261365386-255d56ac-501f-44e9-bb3d-925940801c69.jpg" width=50% height=50%> | 
 |:--:| 
 | Wiring for the power connector. |
+
+### Element Connections
+Strip the wires and solder to the elements. If you are confused about which speaker connection is positive and which is negative, then ask an EE major. The datasheets don not answer this question, but I guess it's some electrical engineering voodoo shit.
+
+### Connecting everything
+You should connect everything to the Icepower 50asx2se module by simply plugging the connectors. The only ambiguity should be in the tweeter and woofer connections. After plugging a crossover output wire to the Signal Input in the amplifier module, the corresponding output channel is the physically closer one. Make sure that the tweeter  and woofer connections (marked in the crossover) actually go into the tweeter and woofer.
+
+Please check the datasheet if something is unclear:
+https://www.parts-express.com/pedocs/manuals/326-112--icepower-50asx2se-class-d-amp-datasheet.pdf 
 
 
 
