@@ -148,6 +148,13 @@ When both of the wires are soldered correctly it should look like this:
 | Tweeter and woofer wires soldered correctly (marked with arrows). |
 
 
+### Aux power cable
+Strip the wires and solder as shown below:
+
+|<img src="https://github.com/Ponkala/audiopoli-protone/assets/1809062/28584fcf-4ae8-456e-aa35-5b69fa746d17" width=50% height=50%> | 
+|:--:| 
+| Correctly soldered aux power cable (marked with arrow). |
+
 ### Power
 
 Insert the fuse inside of power connector. Attach the button to the power connector and check that it aligns with the below image so that the wiring corresponds.
