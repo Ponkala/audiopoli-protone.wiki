@@ -178,9 +178,11 @@ You should connect everything to the Icepower 50asx2se module by simply plugging
 Please check the datasheet if something is unclear:
 https://www.parts-express.com/pedocs/manuals/326-112--icepower-50asx2se-class-d-amp-datasheet.pdf 
 
+A finished module should look something like this:
 
-
-
+|<img src="https://github.com/Ponkala/audiopoli-protone/assets/1809062/07dbe4c2-b171-4885-952c-45dfeb45ca77" width=50% height=50%> | 
+|:--:| 
+| Wiring for the power connector. |
 
 
 
