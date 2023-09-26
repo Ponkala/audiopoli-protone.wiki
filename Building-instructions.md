@@ -170,7 +170,7 @@ Wiring behind the connector. You can cut the small wires from the amplifier powe
 | Wiring for the power connector. |
 
 ### Element Connections
-Strip the wires and solder to the elements. If you are confused about which speaker connection is positive and which is negative, then ask an EE major. The datasheets don not answer this question, but I guess it's some electrical engineering voodoo shit.
+Strip the wires and solder to the elements. If you are confused about which speaker connection is positive and which is negative, then ask an EE major. The datasheets do not answer this question, so I guess it's some electrical engineering voodoo shit.
 
 ### Connecting everything
 You should connect everything to the Icepower 50asx2se module by simply plugging the connectors. The only ambiguity should be in the tweeter and woofer connections. After plugging a crossover output wire to the Signal Input in the amplifier module, the corresponding output channel is the physically closer one. Make sure that the tweeter  and woofer connections (marked in the crossover) actually go into the tweeter and woofer.
