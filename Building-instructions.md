@@ -95,7 +95,7 @@ For completing the speaker pair build, you will need the following 18 items:
 
 11. 2 woofers
 12. 2 tweeters
-13. 2 reflex tubes
+13. 2 reflex tubes ([Tube 50 mm, length 145 mm](https://en.toutlehautparleur.com/tube-50-mm-length-145-mm-for-bass-reflex-cabinet.html)) 
 14. 2 audio guides
 15. 2 audio guide clamps 
 
